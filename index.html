@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ff4d2e">
+  <title>Mira Japanese — Lesson 1 Mastery Test</title>
+  <style>
+    :root{--ink:#111;--paper:#f4f1e8;--red:#ff4d2e;--blue:#3157ff;--yellow:#ffd43b;--green:#1a9b63;--muted:#716f68;--line:#d8d3c7;--shadow:0 18px 60px rgba(17,17,17,.12)}
+    *{box-sizing:border-box} html{font-size:16px} body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,"Noto Sans Thai","Noto Sans JP",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
+    button,input{font:inherit} button{cursor:pointer} .app{max-width:1180px;margin:auto;padding:24px clamp(18px,4vw,54px) 70px}
+    .mast{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:start;border-top:8px solid var(--ink);padding-top:15px}.brand{font-weight:900;letter-spacing:-.06em;font-size:clamp(2.3rem,8vw,6.4rem);line-height:.82}.brand small{display:block;font-size:.18em;letter-spacing:.16em;text-transform:uppercase;margin-top:18px;color:var(--red)}
+    .badge{background:var(--yellow);border:2px solid var(--ink);padding:12px 16px;font-weight:900;box-shadow:5px 5px 0 var(--ink);transform:rotate(2deg)}
+    .panel{background:#fff;border:2px solid var(--ink);box-shadow:var(--shadow);margin-top:34px}.hero{display:grid;grid-template-columns:1.25fr .75fr;min-height:540px}.hero-copy{padding:clamp(28px,5vw,66px);display:flex;flex-direction:column;justify-content:space-between}.kicker{font-size:.78rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}h1{font-size:clamp(2.7rem,7vw,6.3rem);line-height:.92;letter-spacing:-.07em;margin:18px 0 24px;max-width:760px} .lead{font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.7;max-width:660px;color:#35342f}
+    .hero-side{background:var(--red);border-left:2px solid var(--ink);padding:32px;display:flex;flex-direction:column;justify-content:space-between}.big-number{font-size:clamp(6rem,16vw,13rem);font-weight:950;line-height:.75;letter-spacing:-.1em}.stat-list{display:grid;gap:12px}.stat{display:flex;justify-content:space-between;border-top:1.5px solid var(--ink);padding-top:10px;font-weight:800}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{border:2px solid var(--ink);background:var(--ink);color:#fff;padding:15px 22px;font-weight:900;box-shadow:5px 5px 0 var(--blue);transition:.15s transform,.15s box-shadow}.btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--blue)}.btn.secondary{background:#fff;color:var(--ink);box-shadow:5px 5px 0 var(--yellow)}.btn.danger{box-shadow:5px 5px 0 var(--red)}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+    .hidden{display:none!important}.topbar{margin-top:28px;display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center}.progress-wrap{height:12px;background:#ded9ce;border:1.5px solid var(--ink);overflow:hidden}.progress{height:100%;background:var(--blue);width:0;transition:.3s}.counter,.timer{font-weight:950}.timer{width:76px;height:76px;border:3px solid var(--ink);border-radius:50%;display:grid;place-items:center;background:#fff;font-size:1.35rem;position:relative}.timer.warn{background:var(--yellow)}.timer.danger{background:var(--red);color:#fff;animation:pulse .8s infinite alternate}@keyframes pulse{to{transform:scale(1.06)}}
+    .quiz-card{display:grid;grid-template-columns:80px 1fr;margin-top:22px;min-height:510px}.rail{background:var(--blue);color:#fff;border-right:2px solid var(--ink);padding:24px 12px;writing-mode:vertical-rl;text-transform:uppercase;font-weight:950;letter-spacing:.13em}.question-body{padding:clamp(25px,5vw,58px);display:flex;flex-direction:column}.meta{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.82rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em}.question{font-size:clamp(1.65rem,4.2vw,3.4rem);line-height:1.35;font-weight:850;letter-spacing:-.025em;margin:34px 0}.jp{font-family:"Noto Sans JP",system-ui,sans-serif}.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.choice{border:2px solid var(--ink);background:#fff;text-align:left;padding:18px;font-size:1.12rem;font-weight:800;min-height:64px;transition:.12s}.choice:hover{background:var(--yellow);transform:translateY(-2px)}.choice.selected{background:var(--blue);color:#fff}.choice.correct{background:#d9f4e6;border-color:var(--green)}.choice.wrong{background:#ffe0da;border-color:var(--red)}
+    .input-answer{width:100%;border:0;border-bottom:4px solid var(--ink);background:transparent;padding:12px 4px;font-size:clamp(1.5rem,4vw,2.4rem);outline:none}.input-answer:focus{border-color:var(--blue)}.tokens{display:flex;gap:10px;flex-wrap:wrap}.token{border:2px solid var(--ink);background:var(--yellow);padding:12px 16px;font-weight:850}.built{min-height:68px;border-bottom:4px solid var(--ink);padding:12px 4px;font-size:1.5rem;margin-bottom:20px}.question-actions{margin-top:auto;padding-top:34px;display:flex;justify-content:space-between;gap:12px}.feedback{margin-top:25px;border:2px solid var(--ink);padding:20px;background:#fff}.feedback.good{border-left:12px solid var(--green)}.feedback.bad{border-left:12px solid var(--red)}.feedback h3{margin:0 0 10px;font-size:1.3rem}.feedback p{margin:0;line-height:1.75}.answer-key{font-weight:900;color:var(--blue)}
+    .result{padding:clamp(26px,5vw,58px)}.score-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:32px;align-items:start}.score-box{background:var(--yellow);border:2px solid var(--ink);padding:28px}.score-num{font-size:clamp(5rem,14vw,10rem);font-weight:950;line-height:.8;letter-spacing:-.09em}.level{font-size:1.35rem;font-weight:950;margin-top:20px}.analysis{display:grid;gap:14px}.bar-row{display:grid;grid-template-columns:145px 1fr 52px;gap:12px;align-items:center}.mini-bar{height:15px;background:#e3ded2;border:1.5px solid var(--ink)}.mini-bar i{display:block;height:100%;background:var(--blue)}.weakness{margin-top:28px;background:#fff;border:2px solid var(--ink);padding:24px}.wrong-list{display:grid;gap:12px;margin-top:22px}.wrong-item{border-top:1.5px solid var(--line);padding-top:14px}.wrong-item b{display:block;margin-bottom:5px}.footer-note{font-size:.85rem;color:var(--muted);line-height:1.6;margin-top:22px}
+    @media(max-width:760px){.app{padding:14px 14px 50px}.mast{grid-template-columns:1fr}.badge{justify-self:start}.hero{grid-template-columns:1fr}.hero-side{border-left:0;border-top:2px solid var(--ink);min-height:250px}.big-number{font-size:8rem}.topbar{grid-template-columns:auto 1fr}.timer{grid-column:1/-1;justify-self:end;width:62px;height:62px}.quiz-card{grid-template-columns:1fr}.rail{writing-mode:horizontal-tb;border-right:0;border-bottom:2px solid var(--ink);padding:12px 18px}.choices{grid-template-columns:1fr}.score-grid{grid-template-columns:1fr}.bar-row{grid-template-columns:105px 1fr 45px}.question-actions{flex-direction:column-reverse}.question-actions .btn{width:100%}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+<main class="app">
+  <header class="mast"><div class="brand">MIRA<small>Japanese / Lesson 01</small></div><div class="badge">JOB’S N4 PATH</div></header>
+
+  <section id="start" class="panel hero">
+    <div class="hero-copy"><div><div class="kicker">Adaptive mastery test</div><h1>คำช่วย<br>ต้องไม่เดา</h1><p class="lead">แบบทดสอบ 60 ข้อสำหรับ Lesson 1: は・が・を・に・で, います／あります และโครงสร้างประโยค ระบบจะสุ่มลำดับ จับเวลา 60 วินาทีต่อข้อ และนำข้อที่ผิดกลับมาให้ทวน</p></div><div class="actions"><button class="btn" id="startBtn">เริ่มทำแบบทดสอบ</button><button class="btn secondary" id="wrongStartBtn">ฝึกข้อที่เคยผิด</button><button class="btn secondary danger" id="resetBtn">ล้างประวัติ SRS</button></div></div>
+    <aside class="hero-side"><div class="big-number">60</div><div class="stat-list"><div class="stat"><span>TIME</span><span>60 SEC / Q</span></div><div class="stat"><span>ORDER</span><span>RANDOM</span></div><div class="stat"><span>MEMORY</span><span>LOCAL SRS</span></div></div></aside>
+  </section>
+
+  <section id="quiz" class="hidden">
+    <div class="topbar"><div class="counter" id="counter">01 / 60</div><div class="progress-wrap"><div class="progress" id="progress"></div></div><div class="timer" id="timer">60</div></div>
+    <article class="panel quiz-card"><div class="rail" id="rail">PARTICLES</div><div class="question-body"><div class="meta"><span id="typeLabel">เลือกตอบ</span><span id="reviewLabel"></span></div><div class="question jp" id="questionText"></div><div id="answerArea"></div><div id="feedback" class="feedback hidden"></div><div class="question-actions"><button class="btn secondary" id="skipBtn">ข้ามข้อนี้</button><button class="btn" id="submitBtn">ตรวจคำตอบ</button><button class="btn hidden" id="nextBtn">ข้อต่อไป</button></div></div></article>
+  </section>
+
+  <section id="result" class="panel result hidden"><div class="kicker">Result / Lesson 01</div><h1 style="font-size:clamp(2.8rem,7vw,5.7rem)">ผลการเรียนรู้</h1><div class="score-grid"><div class="score-box"><div class="score-num" id="scoreNum">0</div><div class="level" id="levelText"></div></div><div><h2>วิเคราะห์รายหัวข้อ</h2><div class="analysis" id="analysis"></div><div class="weakness" id="weakness"></div></div></div><div class="actions"><button class="btn" id="retryWrongBtn">ฝึกเฉพาะข้อที่ผิด</button><button class="btn secondary" id="restartBtn">ทำชุดสุ่มใหม่</button></div><div class="wrong-list" id="wrongList"></div><p class="footer-note">ข้อมูลข้อที่ผิดและรอบทบทวนถูกเก็บไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น หากล้างข้อมูลเว็บไซต์หรือเปิดด้วยเบราว์เซอร์อื่น ประวัติจะไม่ตามไปด้วย</p></section>
+</main>
+
+<script>
+const Q=(id,cat,type,prompt,answer,explain,extra={})=>({id,cat,type,prompt,answer:Array.isArray(answer)?answer:[answer],explain,...extra});
+const questions=[
+Q(1,'に vs で','mcq','カフェ ___ 本（ほん）を読（よ）みます。','で','カフェเป็นสถานที่ที่เกิดกิจกรรม “อ่าน” จึงใช้ で ส่วน 本 เป็นสิ่งที่ถูกอ่านจึงใช้ を',{choices:['に','で','を','が']}),
+Q(2,'に vs で','mcq','明日（あした）、図書館（としょかん）___ 行（い）きます。','に','図書館เป็นจุดหมายของการไป จึงใช้ に ไม่ใช้ で ซึ่งชี้สถานที่เกิดกิจกรรม',{choices:['は','を','に','で']}),
+Q(3,'に vs で','mcq','図書館（としょかん）___ 日本語（にほんご）を勉強（べんきょう）します。','で','การเรียนเกิดขึ้นที่ห้องสมุด จึงใช้สถานที่ + で',{choices:['に','で','が','を']}),
+Q(4,'に vs で','mcq','部屋（へや）___ 猫（ねこ）がいます。','に','います บอกการมีอยู่ของคนหรือสัตว์ ตำแหน่งที่อยู่ใช้ に',{choices:['を','で','に','は']}),
+Q(5,'に vs で','mcq','猫（ねこ）は部屋（へや）___ 寝（ね）ます。','で','寝ます เป็นกิจกรรม “นอน” ที่เกิดขึ้นในห้อง จึงใช้ で',{choices:['に','で','が','を']}),
+Q(6,'に vs で','mcq','公園（こうえん）___ 走（はし）ります。','で','การวิ่งเป็นกิจกรรม และสวนเป็นสถานที่เกิดกิจกรรมนั้น จึงใช้ で',{choices:['に','で','を','が']}),
+Q(7,'に vs で','mcq','来週（らいしゅう）、東京（とうきょう）___ 行（い）きます。','に','東京เป็นจุดหมายปลายทางของ 行きます จึงใช้ に',{choices:['が','を','で','に']}),
+Q(8,'に vs で','mcq','冷蔵庫（れいぞうこ）の中（なか）___ 水（みず）があります。','に','あります บอกว่าสิ่งของมีอยู่ที่ใด ตำแหน่งนั้นใช้ に',{choices:['に','で','を','は']}),
+Q(9,'に vs で','mcq','台所（だいどころ）___ 料理（りょうり）を作（つく）ります。','で','การทำอาหารเกิดขึ้นในครัว จึงใช้ で',{choices:['に','で','が','は']}),
+Q(10,'に vs で','mcq','机（つくえ）の上（うえ）___ 本（ほん）があります。','に','หนังสือ “มีอยู่” บนโต๊ะ จึงใช้ตำแหน่ง + に + สิ่งของ + があります',{choices:['を','が','で','に']}),
+Q(11,'に vs で','mcq','車（くるま）の中（なか）___ ノアがいます。','に','ประโยคบอกตำแหน่งที่โนอาห์อยู่ด้วย います จึงใช้ に',{choices:['で','を','に','は']}),
+Q(12,'に vs で','mcq','ノアは車（くるま）の中（なか）___ 寝（ね）ます。','で','เมื่อต้องการบอกว่ากิจกรรม “นอน” เกิดในรถ ใช้ で',{choices:['に','で','が','を']}),
+Q(13,'に vs で','mcq','会社（かいしゃ）___ 働（はたら）きます。','で','働きます เป็นกิจกรรมการทำงาน บริษัทจึงเป็นสถานที่เกิดกิจกรรม ใช้ で',{choices:['に','で','を','が']}),
+Q(14,'に vs で','mcq','毎朝（まいあさ）、会社（かいしゃ）___ 行（い）きます。','に','บริษัทเป็นจุดหมายของการไป จึงใช้ に',{choices:['が','を','に','で']}),
+Q(15,'に vs で','mcq','毎朝（まいあさ）七時（しちじ）___ 起（お）きます。','に','เวลาที่เจาะจงมักใช้ に เช่น 七時に起きます',{choices:['を','で','に','が']}),
+
+Q(16,'は vs が','mcq','私（わたし）___ コーヒーが好（す）きです。','は','私は ตั้ง “ฉัน” เป็นหัวข้อ ส่วนสิ่งที่ชอบใช้ コーヒーが',{choices:['は','が','を','に']}),
+Q(17,'は vs が','mcq','だれ ___ 来（き）ましたか。','が','เมื่อถามว่า “ใคร” เป็นผู้ทำกริยา คำถาม だれ ต้องตามด้วย が',{choices:['は','が','を','で']}),
+Q(18,'は vs が','mcq','田中（たなか）さん ___ 何（なに）を作（つく）りましたか。','は','รู้แล้วว่ากำลังพูดถึงคุณทานากะ จึงตั้งเป็นหัวข้อด้วย は แล้วถามว่าสร้างอะไร',{choices:['に','を','が','は']}),
+Q(19,'は vs が','mcq','だれ ___ このケーキを作（つく）りましたか。','が','だれ คือผู้ทำที่ยังไม่รู้และกำลังค้นหา จึงใช้ が ไม่ใช้ は',{choices:['に','は','を','が']}),
+Q(20,'は vs が','mcq','部屋（へや）に犬（いぬ）___ います。','が','ในโครงสร้าง สถานที่に + คน/สัตว์が + います สิ่งที่มีอยู่ใช้ が',{choices:['を','が','は','で']}),
+Q(21,'は vs が','mcq','私（わたし）は日本（にほん）のゲーム ___ 好（す）きです。','が','好き เป็น な-adjective ไม่ใช่คำกริยา สิ่งที่ชอบจึงชี้ด้วย が',{choices:['を','に','が','で']}),
+Q(22,'は vs が','mcq','ジョブさん ___ どこでコーヒーを飲（の）みましたか。','は','กำหนดจ๊อบเป็นหัวข้อที่รู้แล้ว จากนั้นถามข้อมูลใหม่ว่าไปดื่มที่ไหน จึงใช้ は',{choices:['が','を','は','に']}),
+Q(23,'は vs が','mcq','かばんの中（なか）に何（なに）___ ありますか。','が','ถามว่าสิ่งใดมีอยู่ในกระเป๋า คำว่า 何 เป็นสิ่งที่มีอยู่ จึงใช้ が',{choices:['を','は','が','で']}),
+Q(24,'は vs が','mcq','ミンホ ___ 公園（こうえん）で水（みず）を飲（の）みます。','は','มินโฮเป็นหัวข้อของประโยค จึงใช้ は ในประโยคบอกเล่าทั่วไป',{choices:['を','に','は','が']}),
+Q(25,'は vs が','mcq','A：だれが水を飲みましたか。 B：ノア ___ 飲みました。','が','คำตอบต่อคำถาม だれが ต้องใช้ が เพื่อเน้นว่าผู้ทำคือโนอาห์',{choices:['は','が','を','で']}),
+
+Q(26,'を','mcq','毎朝（まいあさ）、コーヒー ___ 飲（の）みます。','を','กาแฟเป็นสิ่งที่ถูกดื่ม หรือกรรมตรงของ 飲みます จึงใช้ を',{choices:['が','に','を','で']}),
+Q(27,'を','mcq','カフェで本（ほん）___ 読（よ）みます。','を','หนังสือเป็นสิ่งที่ถูกอ่าน จึงใช้ 本を読みます',{choices:['は','が','を','に']}),
+Q(28,'を','mcq','家（いえ）でゲーム ___ します。','を','เกมเป็นกิจกรรมที่ทำ รูปพื้นฐานคือ ゲームをします',{choices:['を','が','に','は']}),
+Q(29,'を','mcq','東京（とうきょう）でラーメン ___ 食（た）べます。','を','ราเม็งเป็นสิ่งที่ถูกกิน จึงใช้ を',{choices:['で','に','が','を']}),
+Q(30,'を','mcq','毎日（まいにち）、日本語（にほんご）___ 勉強（べんきょう）します。','を','ภาษาญี่ปุ่นเป็นสิ่งที่เรียน จึงใช้ 日本語を勉強します',{choices:['が','は','を','に']}),
+Q(31,'を','input','เติมคำช่วย: 音楽（おんがく）___ 聞（き）きます。','を','เพลงเป็นสิ่งที่ฟัง จึงใช้ 音楽を聞きます',{placeholder:'พิมพ์คำช่วย 1 ตัว'}),
+Q(32,'を','input','เติมคำช่วย: 写真（しゃしん）___ 撮（と）ります。','を','รูปถ่ายเป็นสิ่งที่ถ่าย จึงใช้ 写真を撮ります',{placeholder:'พิมพ์คำช่วย 1 ตัว'}),
+
+Q(33,'います／あります','mcq','机（つくえ）の上（うえ）に本（ほん）が ___。','あります','本 เป็นสิ่งของ จึงใช้ あります ไม่ใช้ います',{choices:['います','あります','です','します']}),
+Q(34,'います／あります','mcq','公園（こうえん）に子（こ）どもが ___。','います','เด็กเป็นคน จึงใช้ います',{choices:['あります','います','行きます','します']}),
+Q(35,'います／あります','mcq','部屋（へや）にテレビが ___。','あります','โทรทัศน์เป็นสิ่งของ จึงใช้ あります',{choices:['います','あります','見ます','寝ます']}),
+Q(36,'います／あります','mcq','車（くるま）の中（なか）にミンホが ___。','います','มินโฮเป็นสัตว์ จึงใช้ います',{choices:['あります','します','います','行きます']}),
+Q(37,'います／あります','input','เติมคำ: 冷蔵庫（れいぞうこ）の中（なか）にヨーグルトが ________。','あります','โยเกิร์ตเป็นสิ่งของ จึงใช้ あります โครงสร้างคือสถานที่に + สิ่งของが + あります',{placeholder:'พิมพ์คำกริยา'}),
+Q(38,'います／あります','input','เติมคำ: 家（いえ）に友達（ともだち）が ________。','います','เพื่อนเป็นคน จึงใช้ います',{placeholder:'พิมพ์คำกริยา'}),
+Q(39,'います／あります','mcq','ต้นไม้อยู่ในสวน ควรใช้คำกริยาใด?','あります','โดยทั่วไปภาษาญี่ปุ่นใช้ あります กับต้นไม้และพืช แม้จะเป็นสิ่งมีชีวิต เพราะไม่ได้มองว่าเคลื่อนที่เองแบบคนหรือสัตว์',{choices:['います','あります','食べます','来ます']}),
+
+Q(40,'โครงสร้าง','order','เรียงเป็นประโยค: ฉันอ่านหนังสือที่คาเฟ่','私は|カフェで|本を|読みます','ลำดับมาตรฐานคือ หัวข้อ + สถานที่ + กรรม + คำกริยา และคำกริยาอยู่ท้ายประโยค',{tokens:['読みます','本を','私は','カフェで']}),
+Q(41,'โครงสร้าง','order','เรียงเป็นประโยค: พรุ่งนี้จะไปโตเกียว','明日|東京に|行きます','เวลาอยู่ต้นประโยคได้ ตามด้วยจุดหมายに และปิดท้ายด้วย 行きます',{tokens:['行きます','東京に','明日']}),
+Q(42,'โครงสร้าง','order','เรียงเป็นประโยค: มีแมวอยู่ในห้อง','部屋に|猫が|います','โครงสร้างการมีอยู่ของสัตว์คือ สถานที่に + สัตว์が + います',{tokens:['います','部屋に','猫が']}),
+Q(43,'โครงสร้าง','order','เรียงเป็นประโยค: มินโฮดื่มน้ำในสวน','ミンホは|公園で|水を|飲みます','หัวข้อは + สถานที่เกิดกิจกรรมで + กรรมを + คำกริยา',{tokens:['水を','飲みます','公園で','ミンホは']}),
+Q(44,'โครงสร้าง','order','เรียงเป็นประโยค: มีหนังสืออยู่บนโต๊ะ','机の上に|本が|あります','ตำแหน่งใช้ に สิ่งของที่มีอยู่ใช้ が และปิดด้วย あります',{tokens:['本が','あります','机の上に']}),
+Q(45,'โครงสร้าง','order','เรียงเป็นประโยค: โนอาห์นอนในรถ','ノアは|車の中で|寝ます','寝ます เป็นกิจกรรม สถานที่เกิดกิจกรรมจึงใช้ で',{tokens:['車の中で','寝ます','ノアは']}),
+Q(46,'โครงสร้าง','order','เรียงเป็นประโยค: ใครทำเค้กชิ้นนี้?','だれが|このケーキを|作りましたか','คำถามหาผู้ทำใช้ だれが กรรมใช้ を และกริยาอยู่ท้าย',{tokens:['作りましたか','このケーキを','だれが']}),
+Q(47,'โครงสร้าง','order','เรียงเป็นประโยค: ทุกวันเรียนภาษาญี่ปุ่นที่บ้าน','毎日|家で|日本語を|勉強します','เวลา + สถานที่で + สิ่งที่เรียนを + คำกริยา เป็นลำดับที่เป็นกลางและเป็นธรรมชาติ',{tokens:['日本語を','毎日','勉強します','家で']}),
+
+Q(48,'แปลความหมาย','mcq','車（くるま）の中（なか）にノアがいます。','โนอาห์อยู่ในรถ','に กับ います บอกตำแหน่งที่โนอาห์มีอยู่ ไม่ได้บอกว่าโนอาห์กำลังทำกิจกรรม',{choices:['โนอาห์ไปที่รถ','โนอาห์อยู่ในรถ','โนอาห์นอนในรถ','โนอาห์วิ่งข้างรถ']}),
+Q(49,'แปลความหมาย','mcq','ノアは車（くるま）の中（なか）で寝（ね）ます。','โนอาห์นอนในรถ','で ชี้ว่าการนอนเกิดขึ้นภายในรถ ต่างจาก に + います ที่เพียงบอกตำแหน่ง',{choices:['โนอาห์อยู่ในรถ','โนอาห์นอนในรถ','มีรถอยู่ข้างโนอาห์','โนอาห์ไปนอนที่บ้าน']}),
+Q(50,'แปลความหมาย','mcq','田中（たなか）さんは何（なに）を作（つく）りましたか。','คุณทานากะทำอะไร','田中さんは ตั้งคุณทานากะเป็นหัวข้อ ส่วน 何を ถามว่าสิ่งที่ทำคืออะไร',{choices:['ใครทำให้คุณทานากะ','คุณทานากะทำอะไร','คุณทานากะทำที่ไหน','ใครคือคุณทานากะ']}),
+Q(51,'แปลความหมาย','mcq','だれがこの本（ほん）を読（よ）みましたか。','ใครเป็นคนอ่านหนังสือเล่มนี้','だれが ถามหาผู้ทำ 本を เป็นสิ่งที่ถูกอ่าน และ 読みました เป็นอดีต',{choices:['ใครเป็นคนอ่านหนังสือเล่มนี้','อ่านหนังสือเล่มนี้ที่ไหน','หนังสือของใคร','ใครจะซื้อหนังสือเล่มนี้']}),
+
+Q(52,'ประยุกต์','input','แปลเป็นญี่ปุ่น: “มีน้ำอยู่ในตู้เย็น”','冷蔵庫の中に水があります','สถานที่ที่สิ่งของมีอยู่ใช้ に สิ่งของใช้ が และปิดด้วย あります',{accept:['冷蔵庫に水があります'],placeholder:'พิมพ์ประโยคภาษาญี่ปุ่น'}),
+Q(53,'ประยุกต์','input','แปลเป็นญี่ปุ่น: “ฉันดื่มกาแฟที่บ้าน”','家でコーヒーを飲みます','บ้านเป็นสถานที่เกิดการดื่มจึงใช้ で กาแฟเป็นสิ่งที่ถูกดื่มจึงใช้ を',{accept:['私は家でコーヒーを飲みます'],placeholder:'พิมพ์ประโยคภาษาญี่ปุ่น'}),
+Q(54,'ประยุกต์','input','แปลเป็นญี่ปุ่น: “พรุ่งนี้จะไปห้องสมุด”','明日図書館に行きます','ห้องสมุดเป็นจุดหมายของ 行きます จึงใช้ に ส่วน は หลัง 明日 จะใส่หรือไม่ก็ได้ตามบริบท',{accept:['明日は図書館に行きます'],placeholder:'พิมพ์ประโยคภาษาญี่ปุ่น'}),
+Q(55,'ประยุกต์','input','แปลเป็นญี่ปุ่น: “มีสุนัขอยู่ในสวน”','公園に犬がいます','สถานที่ที่สัตว์อยู่ใช้ に สัตว์ที่มีอยู่ใช้ が และใช้ います',{placeholder:'พิมพ์ประโยคภาษาญี่ปุ่น'}),
+Q(56,'ประยุกต์','input','แปลเป็นญี่ปุ่น: “มินโฮกินข้าวในห้อง”','ミンホは部屋でご飯を食べます','มินโฮเป็นหัวข้อใช้ は ห้องเป็นสถานที่เกิดการกินใช้ で และข้าวเป็นกรรมใช้ を',{accept:['ミンホが部屋でご飯を食べます'],placeholder:'พิมพ์ประโยคภาษาญี่ปุ่น'}),
+Q(57,'ประยุกต์','mcq','ข้อใดหมายถึง “มีหนังสืออยู่ที่ห้องสมุด”?','図書館に本があります。','การบอกว่าสิ่งของมีอยู่ใช้ สถานที่に + สิ่งของが + あります',{choices:['図書館で本を読みます。','図書館に本があります。','図書館に本を読みます。','図書館で本があります。']}),
+Q(58,'ประยุกต์','mcq','ข้อใดหมายถึง “อ่านหนังสือที่ห้องสมุด”?','図書館で本を読みます。','อ่านเป็นกิจกรรมจึงใช้สถานที่ + で และสิ่งที่อ่านใช้ を',{choices:['図書館に本があります。','図書館に本を読みます。','図書館で本を読みます。','図書館で本があります。']}),
+Q(59,'ประยุกต์','mcq','A：だれがケーキを作りましたか。 คำตอบใดเป็นธรรมชาติที่สุด?','田中さんが作りました。','คำถาม だれが ต้องตอบผู้ทำด้วย が เพื่อเน้นว่าคนที่ทำคือคุณทานากะ',{choices:['田中さんを作りました。','田中さんに作りました。','田中さんが作りました。','田中さんで作りました。']}),
+Q(60,'ประยุกต์','input','เติม 3 คำช่วยตามลำดับ: 私（わたし）___ 公園（こうえん）___ 水（みず）___ 飲（の）みます。','はでを','ตั้งฉันเป็นหัวข้อด้วย は สวนเป็นสถานที่เกิดการดื่มใช้ で และน้ำเป็นสิ่งที่ถูกดื่มใช้ を',{accept:['は で を','は、で、を','は/で/を'],placeholder:'เช่น は で を'})
+];
+
+const labels={'に vs で':'NI / DE','は vs が':'WA / GA','を':'OBJECT','います／あります':'EXISTENCE','โครงสร้าง':'STRUCTURE','แปลความหมาย':'MEANING','ประยุกต์':'APPLICATION'};
+const storageKey='miraLesson1SRS_v1'; let state={mode:'all',queue:[],index:0,baseTotal:60,baseAnswered:0,answers:[],wrongIds:new Set(),repeated:new Set(),current:null,time:60,timer:null,locked:false,built:[]};
+const $=s=>document.querySelector(s); const els={start:$('#start'),quiz:$('#quiz'),result:$('#result'),counter:$('#counter'),progress:$('#progress'),timer:$('#timer'),rail:$('#rail'),type:$('#typeLabel'),review:$('#reviewLabel'),question:$('#questionText'),area:$('#answerArea'),feedback:$('#feedback'),submit:$('#submitBtn'),next:$('#nextBtn'),skip:$('#skipBtn')};
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const norm=s=>String(s??'').normalize('NFKC').replace(/[\s。、，,.!?！？・]/g,'').toLowerCase();
+function loadSRS(){try{return JSON.parse(localStorage.getItem(storageKey))||{}}catch{return {}}} function saveSRS(s){localStorage.setItem(storageKey,JSON.stringify(s))}
+function dueSort(list){const s=loadSRS(),now=Date.now();return [...list].sort((a,b)=>{const A=s[a.id]||{},B=s[b.id]||{};const aw=(A.wrong||0)*10+((A.due||0)<=now?3:0)+Math.random();const bw=(B.wrong||0)*10+((B.due||0)<=now?3:0)+Math.random();return bw-aw})}
+function startQuiz(mode='all'){
+  const s=loadSRS(); let pool=questions;
+  if(mode==='wrong') pool=questions.filter(q=>(s[q.id]?.wrong||0)>0);
+  if(!pool.length){alert('ยังไม่มีข้อที่เคยผิด ลองทำชุดเต็มก่อนนะจ๊อบ');return}
+  state={mode,queue:mode==='all'?dueSort(shuffle(pool)):dueSort(pool),index:0,baseTotal:pool.length,baseAnswered:0,answers:[],wrongIds:new Set(),repeated:new Set(),current:null,time:60,timer:null,locked:false,built:[]};
+  els.start.classList.add('hidden');els.result.classList.add('hidden');els.quiz.classList.remove('hidden');showQuestion();
+}
+function showQuestion(){
+  clearInterval(state.timer); if(state.index>=state.queue.length){finish();return}
+  const item=state.queue[state.index],q=item.q||item;state.current={q,isReview:!!item.review};state.locked=false;state.built=[];state.time=60;
+  els.counter.textContent=String(Math.min(state.baseAnswered+1,state.baseTotal)).padStart(2,'0')+' / '+state.baseTotal;els.progress.style.width=(state.baseAnswered/state.baseTotal*100)+'%';els.timer.textContent='60';els.timer.className='timer';els.rail.textContent=labels[q.cat]||q.cat;els.type.textContent=q.type==='mcq'?'เลือกตอบ':q.type==='order'?'เรียงประโยค':'พิมพ์คำตอบ';els.review.textContent=state.current.isReview?'↻ SPACED REVIEW':'';els.question.innerHTML=q.prompt;els.feedback.className='feedback hidden';els.feedback.innerHTML='';els.submit.classList.remove('hidden');els.next.classList.add('hidden');els.skip.classList.remove('hidden');els.submit.disabled=q.type!=='input';renderAnswer(q);els.question.scrollIntoView({behavior:'smooth',block:'center'});
+  state.timer=setInterval(()=>{state.time--;els.timer.textContent=state.time;if(state.time<=15)els.timer.classList.add('warn');if(state.time<=7)els.timer.classList.add('danger');if(state.time<=0){clearInterval(state.timer);grade(true)}},1000);
+}
+function renderAnswer(q){els.area.innerHTML='';if(q.type==='mcq'){const box=document.createElement('div');box.className='choices';shuffle(q.choices).forEach(c=>{const b=document.createElement('button');b.className='choice jp';b.textContent=c;b.onclick=()=>{if(state.locked)return;box.querySelectorAll('.choice').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');b.dataset.value=c;els.submit.disabled=false};box.appendChild(b)});els.area.appendChild(box)}else if(q.type==='input'){const inp=document.createElement('input');inp.className='input-answer jp';inp.placeholder=q.placeholder||'พิมพ์คำตอบ';inp.autocomplete='off';inp.spellcheck=false;inp.oninput=()=>els.submit.disabled=!inp.value.trim();inp.onkeydown=e=>{if(e.key==='Enter'&&!els.submit.disabled)grade(false)};els.area.appendChild(inp);setTimeout(()=>inp.focus(),100)}else{const built=document.createElement('div');built.className='built jp';built.textContent='แตะคำตามลำดับ';const tokens=document.createElement('div');tokens.className='tokens';shuffle(q.tokens).forEach((t,i)=>{const b=document.createElement('button');b.className='token jp';b.textContent=t;b.onclick=()=>{if(state.locked)return;state.built.push(t);b.disabled=true;built.textContent=state.built.join(' ');els.submit.disabled=false};tokens.appendChild(b)});const reset=document.createElement('button');reset.className='btn secondary';reset.style.marginTop='16px';reset.textContent='เริ่มเรียงใหม่';reset.onclick=()=>{state.built=[];built.textContent='แตะคำตามลำดับ';tokens.querySelectorAll('button').forEach(b=>b.disabled=false);els.submit.disabled=true};els.area.append(built,tokens,reset)}}
+function getUserAnswer(q){if(q.type==='mcq')return els.area.querySelector('.selected')?.textContent||'';if(q.type==='input')return els.area.querySelector('input')?.value||'';return state.built.join('|')}
+function validAnswers(q){return [...q.answer,...(q.accept||[])].map(norm)}
+function grade(timedOut=false,skipped=false){if(state.locked)return;state.locked=true;clearInterval(state.timer);const q=state.current.q,user=timedOut||skipped?'':getUserAnswer(q),ok=!timedOut&&!skipped&&validAnswers(q).includes(norm(user));
+  if(q.type==='mcq')els.area.querySelectorAll('.choice').forEach(b=>{if(validAnswers(q).includes(norm(b.textContent)))b.classList.add('correct');else if(b.classList.contains('selected'))b.classList.add('wrong')});
+  const answer=q.answer[0].replaceAll('|',' ');els.feedback.className='feedback '+(ok?'good':'bad');els.feedback.innerHTML='<h3>'+(ok?'ถูกต้อง':'ยังไม่ถูก')+(timedOut?' — หมดเวลา':'')+'</h3><p><span class="answer-key">คำตอบ: '+answer+'</span><br>'+q.explain+'</p>';
+  els.submit.classList.add('hidden');els.skip.classList.add('hidden');els.next.classList.remove('hidden');
+  if(!state.current.isReview){state.baseAnswered++;state.answers.push({id:q.id,cat:q.cat,ok,user,answer});if(!ok){state.wrongIds.add(q.id);scheduleReview(q)}}
+  updateSRS(q,ok);els.progress.style.width=(state.baseAnswered/state.baseTotal*100)+'%';
+}
+function scheduleReview(q){if(state.mode!=='all'||state.repeated.has(q.id))return;state.repeated.add(q.id);const pos=Math.min(state.index+5+Math.floor(Math.random()*3),state.queue.length);state.queue.splice(pos,0,{q,review:true})}
+function updateSRS(q,ok){const s=loadSRS(),x=s[q.id]||{seen:0,wrong:0,streak:0,interval:0};x.seen++;if(ok){x.streak++;x.interval=x.streak===1?1:x.streak===2?3:Math.min(30,Math.max(7,x.interval*2));x.due=Date.now()+x.interval*86400000}else{x.wrong++;x.streak=0;x.interval=0;x.due=Date.now()+5*60000}s[q.id]=x;saveSRS(s)}
+function finish(){clearInterval(state.timer);els.quiz.classList.add('hidden');els.result.classList.remove('hidden');const total=state.answers.length,correct=state.answers.filter(a=>a.ok).length,pct=total?Math.round(correct/total*100):0;$('#scoreNum').textContent=pct;$('#levelText').textContent=pct>=90?'ยอดเยี่ยม — พร้อมขึ้นบทต่อไป':pct>=80?'ผ่าน — ทบทวนจุดพลาดอีกเล็กน้อย':pct>=65?'กำลังพัฒนา — ควรฝึกเฉพาะจุด':'ต้องปู Lesson 1 ซ้ำให้แน่น';
+  const cats=[...new Set(questions.map(q=>q.cat))],rows=cats.map(cat=>{const a=state.answers.filter(x=>x.cat===cat);if(!a.length)return'';const p=Math.round(a.filter(x=>x.ok).length/a.length*100);return '<div class="bar-row"><b>'+cat+'</b><div class="mini-bar"><i style="width:'+p+'%"></i></div><span>'+p+'%</span></div>'}).join('');$('#analysis').innerHTML=rows;
+  const weak=cats.map(cat=>{const a=state.answers.filter(x=>x.cat===cat);return{cat,p:a.length?Math.round(a.filter(x=>x.ok).length/a.length*100):100}}).sort((a,b)=>a.p-b.p).slice(0,2);$('#weakness').innerHTML='<h2>จุดที่ควรทบทวน</h2><p>'+weak.map(x=>'<b>'+x.cat+'</b> '+weakText(x.cat)).join('<br>')+'</p>';
+  const wrong=state.answers.filter(a=>!a.ok);$('#wrongList').innerHTML=wrong.length?'<h2>ข้อที่ตอบผิด</h2>'+wrong.map(a=>{const q=questions.find(x=>x.id===a.id);return '<div class="wrong-item"><b>ข้อ '+q.id+' · '+q.prompt+'</b><span>คำตอบ: '+q.answer[0].replaceAll('|',' ')+' — '+q.explain+'</span></div>'}).join(''):'<div class="weakness"><b>ไม่มีข้อผิดในรอบนี้</b><br>จ๊อบควบคุมคำช่วย Lesson 1 ได้ดีมาก</div>';$('#retryWrongBtn').disabled=!wrong.length;els.result.scrollIntoView({behavior:'smooth'});
+}
+function weakText(cat){return({'に vs で':'— แยก “ตำแหน่งที่มีอยู่” กับ “สถานที่เกิดกิจกรรม” ให้เร็วขึ้น','は vs が':'— ทบทวนหัวข้อที่รู้แล้ว เทียบกับผู้ทำหรือข้อมูลใหม่','を':'— ระบุสิ่งที่ถูกกระทำก่อนเลือก を','います／あります':'— แยกคน/สัตว์ออกจากสิ่งของและพืช','โครงสร้าง':'— ฝึกวางคำกริยาไว้ท้ายประโยค','แปลความหมาย':'— อ่านคำช่วยก่อนเดาความหมายจากคำศัพท์','ประยุกต์':'— ฝึกสร้างประโยคเองโดยไม่พึ่งตัวเลือก'})[cat]||''}
+els.submit.onclick=()=>grade(false);els.skip.onclick=()=>grade(false,true);els.next.onclick=()=>{state.index++;showQuestion()};$('#startBtn').onclick=()=>startQuiz('all');$('#wrongStartBtn').onclick=()=>startQuiz('wrong');$('#retryWrongBtn').onclick=()=>{const s=loadSRS();startQuiz('wrong')};$('#restartBtn').onclick=()=>startQuiz('all');$('#resetBtn').onclick=()=>{if(confirm('ล้างประวัติข้อผิดและรอบทบทวนทั้งหมด?')){localStorage.removeItem(storageKey);alert('ล้างประวัติแล้ว')}};
+</script>
+</body>
+</html>
